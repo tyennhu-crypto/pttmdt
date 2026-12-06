@@ -1,0 +1,254 @@
+/* --- BIẾN CSS TÙY CHỈNH --- */
+:root {
+    --primary-color: #2c3e50;
+    --success-color: #27ae60;
+    --border-color: #e0e0e0;
+    --bg-light: #f9f9f9;
+    --text-main: #333;
+    --text-muted: #777;
+}
+
+/* --- RESET & TYPOGRAPHY --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-main);
+    background-color: #fff;
+    line-height: 1.6;
+    padding-bottom: 50px;
+}
+
+.page-header {
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 30px;
+}
+
+/* --- LAYOUT CHÍNH (Desktop) --- */
+.cart-container {
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    align-items: flex-start; /* Cho phép cột phải sticky hoạt động tốt */
+}
+
+/* --- CỘT TRÁI: DANH SÁCH SẢN PHẨM --- */
+.cart-items-section {
+    flex: 2; /* Chiếm 2/3 không gian */
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.cart-item img {
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.item-details {
+    flex: 1;
+}
+
+.item-name {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.item-price {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.item-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.qty-input {
+    width: 60px;
+    padding: 8px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    text-align: center;
+}
+
+.btn-remove {
+    background: none;
+    border: none;
+    color: #e74c3c;
+    cursor: pointer;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+/* --- CỘT PHẢI: CART SUMMARY --- */
+.cart-summary {
+    flex: 1; /* Chiếm 1/3 không gian */
+    background-color: var(--bg-light);
+    padding: 25px;
+    border-radius: 12px;
+    position: sticky; /* Ghim khung này khi cuộn */
+    top: 20px;
+    /* Thêm 2 dòng dưới đây */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08); 
+    border: 1px solid var(--border-color);
+}
+
+/* Thanh tiến trình Freeship */
+.freeship-progress-box {
+    margin-bottom: 25px;
+}
+
+.progress-text {
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: var(--text-main);
+}
+
+.progress-bar-bg {
+    width: 100%;
+    height: 10px;
+    background-color: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background-color: var(--success-color);
+    transition: width 0.4s ease;
+}
+
+/* Tổng tiền */
+.summary-totals {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.summary-totals li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 15px;
+    color: var(--text-muted);
+}
+
+.summary-totals .total-line {
+    border-top: 1px solid var(--border-color);
+    padding-top: 15px;
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--text-main);
+}
+
+/* Nút thanh toán */
+.btn-checkout {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--primary-color);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 25px;
+    transition: background 0.3s;
+}
+
+.btn-checkout:hover {
+    background-color: #1a252f;
+}
+
+/* Cross-sell (Gợi ý mua thêm) */
+.cross-sell-box {
+    border-top: 1px solid var(--border-color);
+    padding-top: 20px;
+}
+
+.cross-sell-box h4 {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.cross-sell-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    background: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.cross-sell-item img {
+    border-radius: 4px;
+}
+
+.cross-sell-info {
+    flex: 1;
+}
+
+.cs-name {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+.cs-price {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.btn-add-cs {
+    padding: 6px 10px;
+    background-color: #fff;
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-add-cs:hover {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+/* --- RESPONSIVE (Điện thoại & Tablet nhỏ) --- */
+@media (max-width: 768px) {
+    .cart-container {
+        flex-direction: column; /* Đẩy Summary xuống dưới */
+    }
+
+    .cart-items-section, .cart-summary {
+        width: 100%;
+        flex: none;
+    }
+
+    .cart-summary {
+        position: static; /* Bỏ sticky trên mobile */
+        margin-top: 20px;
+    }
+
+    .cart-item {
+        flex-wrap: wrap; /* Cho phép rớt dòng nếu màn hình quá hẹp */
+    }
+}

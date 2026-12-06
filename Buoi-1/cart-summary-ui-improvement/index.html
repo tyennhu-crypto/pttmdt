@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng - The Craft House (Bản Demo)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <h1>Giỏ hàng của bạn</h1>
+    </header>
+
+    <main class="cart-container">
+        <!-- Cột trái: Danh sách 4 sản phẩm -->
+        <section class="cart-items-section">
+            <div class="cart-item">
+                <img src="https://placehold.co/100x100?text=SP+1" alt="Cờ Vua Lumina Monochrome">
+                <div class="item-details">
+                    <h3 class="item-name">Cờ Vua Lumina Monochrome</h3>
+                    <p class="item-price">2.744.000đ</p>
+                </div>
+                <div class="item-actions">
+                    <input type="number" value="1" min="1" class="qty-input">
+                    <button class="btn-remove">Xóa</button>
+                </div>
+            </div>
+
+            <div class="cart-item">
+                <img src="https://placehold.co/100x100?text=SP+2" alt="Đèn Skytree">
+                <div class="item-details">
+                    <h3 class="item-name">Đèn Skytree Gỗ Xoan</h3>
+                    <p class="item-price">2.895.000đ</p>
+                </div>
+                <div class="item-actions">
+                    <input type="number" value="1" min="1" class="qty-input">
+                    <button class="btn-remove">Xóa</button>
+                </div>
+            </div>
+
+            <div class="cart-item">
+                <img src="https://placehold.co/100x100?text=SP+3" alt="Thớt Gỗ Cặp Đôi">
+                <div class="item-details">
+                    <h3 class="item-name">Thớt Gỗ Cặp Đôi</h3>
+                    <p class="item-price">350.000đ</p>
+                </div>
+                <div class="item-actions">
+                    <input type="number" value="1" min="1" class="qty-input">
+                    <button class="btn-remove">Xóa</button>
+                </div>
+            </div>
+
+            <div class="cart-item">
+                <img src="https://placehold.co/100x100?text=SP+4" alt="Sổ Tay Làng Ngói">
+                <div class="item-details">
+                    <h3 class="item-name">Sổ Tay Làng Ngói</h3>
+                    <p class="item-price">120.000đ</p>
+                </div>
+                <div class="item-actions">
+                    <input type="number" value="2" min="1" class="qty-input">
+                    <button class="btn-remove">Xóa</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cột phải: Cart Summary (Trọng tâm PA2) -->
+        <aside class="cart-summary">
+            <!-- 1. Động lực: Thanh tiến trình Freeship -->
+            <div class="freeship-progress-box">
+                <p class="progress-text">Mua thêm <strong>150.000đ</strong> để được Miễn phí vận chuyển!</p>
+                <div class="progress-bar-bg">
+                    <!-- Thuộc tính style mô phỏng thanh đã đầy 70% -->
+                    <div class="progress-bar-fill" style="width: 70%;"></div>
+                </div>
+            </div>
+
+            <!-- 2. Tóm tắt chi phí -->
+            <ul class="summary-totals">
+                <li><span>Tạm tính</span> <span>6.109.000đ</span></li>
+                <li><span>Phí giao hàng</span> <span>Chưa tính</span></li>
+                <li class="total-line"><span>Tổng cộng</span> <span>6.109.000đ</span></li>
+            </ul>
+
+            <!-- 3. Hành động -->
+            <button class="btn-checkout">Tiến hành thanh toán</button>
+
+            <!-- 4. Gợi ý mua thêm (Cross-sell) -->
+            <section class="cross-sell-box">
+                <h4>Gợi ý thêm cho bạn (Nhanh đạt Freeship)</h4>
+                
+                <div class="cross-sell-item">
+                    <img src="https://placehold.co/60x60?text=Pin" alt="Pin Gỗ Việt Nam">
+                    <div class="cross-sell-info">
+                        <p class="cs-name">Pin Gỗ Món Ăn VN</p>
+                        <p class="cs-price">89.000đ</p>
+                    </div>
+                    <button class="btn-add-cs">+ Thêm</button>
+                </div>
+
+                <div class="cross-sell-item">
+                    <img src="https://placehold.co/60x60?text=Moc" alt="Móc khóa">
+                    <div class="cross-sell-info">
+                        <p class="cs-name">Móc Khóa Da Thú Cưng</p>
+                        <p class="cs-price">120.000đ</p>
+                    </div>
+                    <button class="btn-add-cs">+ Thêm</button>
+                </div>
+            </section>
+        </aside>
+    </main>
+
+</body>
+</html>

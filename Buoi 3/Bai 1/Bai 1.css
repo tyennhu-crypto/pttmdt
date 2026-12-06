@@ -1,0 +1,46 @@
+h1{
+    color: blue;
+    text-align: center;
+    font-weight: bolder;
+    text-decoration: underline;
+    font-size: 30px;
+}
+.bit{
+    color: red; 
+    text-align: right;
+    font-style: italic;
+    border: 5px dotted #f9f910; 
+    border-radius: 27px;       
+    background-color: grey;    
+    font-size: 15px;
+    opacity: 50%;
+}
+.my-box {
+  border-radius: 240px;
+  border: 4px double #a3a61c;
+}
+ .my-text {
+  color: #ffffff;
+  background-color: #312b2b;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 64px;
+  font-weight: bold;
+  text-shadow:
+    0 -1px 4px #ffffff,
+    0 -2px 10px #ffff00,
+    0 -10px 20px #ff8000,
+    0 -18px 40px #ff0000,
+    2px -16px 40px #ff6600,
+    4px -14px 40px #06eabc;
+  padding: 40px 16px;
+  text-align: center;
+}
+body{
+    background: #D0E4F5 url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT74BPJ5S3Mbl_dfzccrLY9zaO-g6glbuTDAQ0CstRxzg&s=10") repeat fixed 7px 4px;
+background-size: 30px;
+}
+img{
+    width: 500px;
+  clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+ pointer-events: none;
+}
