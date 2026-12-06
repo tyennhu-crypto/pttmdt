@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.7 | Contextual Selectors</title>
+  <link rel="stylesheet" href="../css/lab.css">
+  <style>
+    .catalog p { color: #475569; }
+    .catalog > p { padding: 10px; background: #eef2ff; }
+    .catalog h3 + p { font-weight: 800; }
+    .catalog h3 ~ p { border-left: 3px solid #d5dcf5; padding-left: 10px; }
+  </style>
+</head>
+<body>
+  <main class="lesson">
+    <nav class="lesson-nav" aria-label="Điều hướng bài học"><a href="../index.html">← Portfolio Lab CSS</a><a href="../Excercise 4.6/index.html">← Bài trước</a><a href="../Excercise 4.8/index.html">Bài tiếp theo →</a></nav>
+    <header class="lesson-header"><p class="lesson-number">Exercise 4.7 · Contextual Selectors</p><h1>Chọn phần tử theo quan hệ</h1><p>Combinator giúp chọn phần tử dựa trên vị trí của nó trong một cấu trúc HTML.</p></header>
+    <section class="lesson-card"><h2>Nội dung trong danh mục sản phẩm</h2>
+      <div class="demo catalog">
+        <p>Thông báo nằm ngay dưới danh mục (con trực tiếp).</p>
+        <section><h3>Máy pha cà phê</h3><p>Giá bán: 1.290.000₫</p><p>Còn hàng · Giao trong 2 ngày</p></section>
+      </div>
+      <pre class="code-sample">.catalog p       /* hậu duệ */
+.catalog > p     /* con trực tiếp */
+h3 + p           /* phần tử p liền kề phía sau */
+h3 ~ p           /* các p cùng cấp phía sau */</pre>
+      <p>Chọn theo ngữ cảnh có thể giảm việc thêm class, nhưng nên giữ selector đủ ngắn để dễ bảo trì.</p>
+    </section>
+  </main>
+</body>
+</html>

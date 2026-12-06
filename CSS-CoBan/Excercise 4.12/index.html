@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.12 | CSS Fonts</title>
+  <link rel="stylesheet" href="../css/lab.css">
+  <style>
+    .font-system { font-family: Georgia, "Times New Roman", serif; }
+    .font-ui { font-family: Arial, Helvetica, sans-serif; }
+    @font-face { font-family: "DemoLocal"; src: local("Georgia"); font-display: swap; }
+    .font-face-demo { font-family: "DemoLocal", Georgia, serif; }
+  </style>
+</head>
+<body>
+  <main class="lesson">
+    <nav class="lesson-nav" aria-label="Điều hướng bài học"><a href="../index.html">← Portfolio Lab CSS</a><a href="../Excercise 4.11/index.html">← Bài trước</a><a href="../Excercise 4.13/index.html">Bài tiếp theo →</a></nav>
+    <header class="lesson-header"><p class="lesson-number">Exercise 4.12 · CSS Fonts</p><h1>Chọn font chữ phù hợp</h1><p>Font chữ tạo sắc thái cho giao diện; cần khai báo font dự phòng để nội dung vẫn hiển thị khi font chính không sẵn có.</p></header>
+    <section class="lesson-card"><h2>So sánh kiểu chữ</h2>
+      <div class="demo"><p class="font-ui">Sans-serif · Giao diện cửa hàng thường dùng chữ gọn, dễ đọc trên màn hình.</p><p class="font-system">Serif · Có chân, tạo cảm giác biên tập và khác biệt.</p><p class="font-face-demo">Font-face · Có thể khai báo nguồn font theo hướng dẫn tài liệu và thêm font dự phòng.</p></div>
+      <pre class="code-sample">@font-face {
+  font-family: "TenFont";
+  src: url("fonts/ten-font.woff2") format("woff2");
+  font-display: swap;
+}
+body { font-family: "TenFont", Arial, sans-serif; }</pre>
+      <p>Ví dụ khai báo nguồn bên ngoài ở trên là mẫu cú pháp; bài này dùng font hệ thống để hiển thị ổn định mà không cần tải thêm tệp font.</p>
+    </section>
+  </main>
+</body>
+</html>

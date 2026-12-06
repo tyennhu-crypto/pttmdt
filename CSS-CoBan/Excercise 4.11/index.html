@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.11 | CSS Font Sizes</title>
+  <link rel="stylesheet" href="../css/lab.css">
+  <style>
+    .size-px { font-size: 18px; }
+    .size-rem { font-size: 1.25rem; }
+    .size-relative { font-size: 1.2em; }
+  </style>
+</head>
+<body>
+  <main class="lesson">
+    <nav class="lesson-nav" aria-label="Điều hướng bài học"><a href="../index.html">← Portfolio Lab CSS</a><a href="../Excercise 4.10/index.html">← Bài trước</a><a href="../Excercise 4.12/index.html">Bài tiếp theo →</a></nav>
+    <header class="lesson-header"><p class="lesson-number">Exercise 4.11 · CSS Font Sizes</p><h1>Kích thước chữ linh hoạt</h1><p>px là đơn vị cố định phổ biến; rem dựa trên cỡ chữ gốc và em dựa trên cỡ chữ phần tử cha.</p></header>
+    <section class="lesson-card"><h2>Cùng một thông tin, ba đơn vị</h2>
+      <div class="demo"><p class="size-px">Giá hiện tại: 349.000₫ · 18px</p><p class="size-rem">Giá hiện tại: 349.000₫ · 1.25rem</p><div style="font-size: 16px"><p class="size-relative">Giá hiện tại: 349.000₫ · 1.2em trong cha 16px</p></div></div>
+      <pre class="code-sample">.price { font-size: 18px; }
+.price { font-size: 1.25rem; }
+.price { font-size: 1.2em; }</pre>
+      <p>rem giúp giữ tỷ lệ nhất quán theo cỡ chữ gốc; em hữu ích khi cần tỷ lệ tương đối với thành phần cha.</p>
+    </section>
+  </main>
+</body>
+</html>

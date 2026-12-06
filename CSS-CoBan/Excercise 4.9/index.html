@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.9 | Borders, Margins, and Padding</title>
+  <link rel="stylesheet" href="../css/lab.css">
+  <style>
+    .box-demo { margin: 18px; padding: 20px; border: 4px solid #3157d5; outline: 2px dashed #f59e0b; background: #eef2ff; }
+    .reset-demo { margin: 0; padding: 0; list-style: none; }
+    .reset-demo li { margin: 5px 0; padding: 8px 12px; border-radius: 8px; background: #e4f7ef; }
+  </style>
+</head>
+<body>
+  <main class="lesson">
+    <nav class="lesson-nav" aria-label="Điều hướng bài học"><a href="../index.html">← Portfolio Lab CSS</a><a href="../Excercise 4.8/index.html">← Bài trước</a><a href="../Excercise 4.10/index.html">Bài tiếp theo →</a></nav>
+    <header class="lesson-header"><p class="lesson-number">Exercise 4.9 · Borders, Margins, and Padding</p><h1>Box Model trong CSS</h1><p>Mỗi phần tử là một chiếc hộp gồm content, padding, border và margin; CSS reset giúp bắt đầu từ quy tắc nhất quán.</p></header>
+    <section class="lesson-card"><h2>Khoảng cách của thẻ sản phẩm</h2>
+      <div class="demo"><div class="box-demo"><strong>Nội dung thẻ</strong><br>Padding tạo khoảng cách bên trong; border bao quanh hộp; margin tạo khoảng cách với phần tử khác.</div></div>
+      <pre class="code-sample">.product-card {
+  margin: 18px;
+  padding: 20px;
+  border: 4px solid #3157d5;
+  box-sizing: border-box;
+}</pre>
+      <h3>Reset danh sách</h3><ul class="reset-demo"><li>Trang chủ</li><li>Danh mục</li><li>Giỏ hàng</li></ul>
+      <p>Đặt <code>box-sizing: border-box</code> giúp width bao gồm padding và border, thuận tiện hơn khi tính kích thước.</p>
+    </section>
+  </main>
+</body>
+</html>

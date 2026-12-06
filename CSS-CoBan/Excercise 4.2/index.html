@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.2 | Embedded Style Sheets</title>
+  <link rel="stylesheet" href="../css/lab.css">
+  <style>
+    .embedded-note { color: #155e45; background: #e4f7ef; padding: 16px; border-left: 5px solid #28a879; border-radius: 8px; }
+    .embedded-note { color: #176b4d; }
+  </style>
+</head>
+<body>
+  <main class="lesson">
+    <nav class="lesson-nav" aria-label="Điều hướng bài học"><a href="../index.html">← Portfolio Lab CSS</a><a href="../Excercise 4.1/index.html">← Bài trước</a><a href="../Excercise 4.3/index.html">Bài tiếp theo →</a></nav>
+    <header class="lesson-header">
+      <p class="lesson-number">Exercise 4.2 · Embedded Style Sheets</p>
+      <h1>Khai báo CSS trong trang</h1>
+      <p>Thẻ <code>&lt;style&gt;</code> trong phần <code>&lt;head&gt;</code> áp dụng các quy tắc cho tài liệu hiện tại.</p>
+    </header>
+    <section class="lesson-card">
+      <h2>Quan sát cascade và thứ tự quy tắc</h2>
+      <div class="demo"><p class="embedded-note">Quy tắc thứ hai cùng selector xuất hiện sau sẽ ghi đè màu chữ từ quy tắc thứ nhất.</p></div>
+      <pre class="code-sample">.embedded-note { color: #155e45; }
+.embedded-note { color: #176b4d; }</pre>
+      <p>Cả hai selector có specificity như nhau nên quy tắc khai báo sau được ưu tiên theo thứ tự nguồn. Ngoài thứ tự, cascade còn xét origin, importance và specificity.</p>
+    </section>
+  </main>
+</body>
+</html>

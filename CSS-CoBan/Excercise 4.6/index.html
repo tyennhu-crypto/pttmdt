@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.6 | Pseudo Selectors and Lists</title>
+  <link rel="stylesheet" href="../css/lab.css">
+  <style>
+    .shop-nav { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+    .shop-nav a { display: block; padding: 9px 13px; border-radius: 9px; color: #3157d5; text-decoration: none; }
+    .shop-nav a:hover { background: #3157d5; color: #fff; }
+    .shop-nav a:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    .shop-nav a:active { transform: translateY(1px); }
+    .shop-nav li:first-child a { font-weight: 800; }
+  </style>
+</head>
+<body>
+  <main class="lesson">
+    <nav class="lesson-nav" aria-label="Điều hướng bài học"><a href="../index.html">← Portfolio Lab CSS</a><a href="../Excercise 4.5/index.html">← Bài trước</a><a href="../Excercise 4.7/index.html">Bài tiếp theo →</a></nav>
+    <header class="lesson-header"><p class="lesson-number">Exercise 4.6 · Pseudo Selectors and Lists</p><h1>Trạng thái liên kết và danh sách</h1><p>Pseudo-class chọn phần tử theo trạng thái tương tác, giúp menu phản hồi khi rê chuột, dùng bàn phím hoặc nhấn.</p></header>
+    <section class="lesson-card"><h2>Menu cửa hàng</h2>
+      <div class="demo">
+        <ul class="shop-nav">
+          <li><a href="#san-pham">Sản phẩm</a></li><li><a href="#khuyen-mai">Khuyến mãi</a></li><li><a href="#ho-tro">Hỗ trợ</a></li>
+        </ul>
+        <p>Thử rê chuột, nhấn Tab để focus và bấm giữ liên kết để xem các trạng thái khác nhau.</p>
+      </div>
+      <pre class="code-sample">a:hover { ... }
+a:focus-visible { outline: ... }
+a:active { ... }
+li:first-child a { ... }</pre>
+      <p>Dùng <code>:focus-visible</code> giúp người dùng bàn phím nhận biết vị trí đang chọn; không nên chỉ dựa vào màu hover.</p>
+    </section>
+  </main>
+</body>
+</html>

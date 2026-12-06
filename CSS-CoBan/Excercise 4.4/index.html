@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.4 | Element, Class, and ID Selectors</title>
+  <link rel="stylesheet" href="../css/lab.css">
+  <style>
+    h3 { color: #3157d5; }
+    .product-name { font-weight: 800; }
+    #featured-product { border: 2px solid #3157d5; background: #eef2ff; }
+  </style>
+</head>
+<body>
+  <main class="lesson">
+    <nav class="lesson-nav" aria-label="Điều hướng bài học"><a href="../index.html">← Portfolio Lab CSS</a><a href="../Excercise 4.3/index.html">← Bài trước</a><a href="../Excercise 4.5/index.html">Bài tiếp theo →</a></nav>
+    <header class="lesson-header"><p class="lesson-number">Exercise 4.4 · Element, Class, and ID Selectors</p><h1>Chọn phần tử, class và id</h1><p>Ba cách chọn phổ biến giúp áp dụng kiểu theo loại phần tử, nhóm thành phần hoặc một phần tử duy nhất.</p></header>
+    <section class="lesson-card"><h2>Thẻ sản phẩm minh họa</h2>
+      <div class="demo">
+        <article id="featured-product" class="product-card"><h3 class="product-name">Bình giữ nhiệt 500 ml</h3><p class="product-price">249.000₫</p></article>
+        <article class="product-card"><h3 class="product-name">Túi vải tiện dụng</h3><p>149.000₫</p></article>
+      </div>
+      <pre class="code-sample">h3 { ... }                 /* element */
+.product-name { ... }      /* class */
+#featured-product { ... }  /* id */</pre>
+      <p>Selector phần tử dùng chung cho mọi tiêu đề h3; class có thể tái sử dụng; id định danh duy nhất cho sản phẩm nổi bật.</p>
+    </section>
+  </main>
+</body>
+</html>

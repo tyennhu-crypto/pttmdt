@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.5 | Attribute Selectors</title>
+  <link rel="stylesheet" href="../css/lab.css">
+  <style>
+    a[target] { font-weight: 800; }
+    a[href^="https"] { color: #187751; }
+    input[type="email"] { border: 2px solid #3157d5; }
+    [class~="sale"] { background: #fff0e4; }
+  </style>
+</head>
+<body>
+  <main class="lesson">
+    <nav class="lesson-nav" aria-label="Điều hướng bài học"><a href="../index.html">← Portfolio Lab CSS</a><a href="../Excercise 4.4/index.html">← Bài trước</a><a href="../Excercise 4.6/index.html">Bài tiếp theo →</a></nav>
+    <header class="lesson-header"><p class="lesson-number">Exercise 4.5 · Attribute Selectors</p><h1>Chọn theo thuộc tính</h1><p>Selector thuộc tính có thể kiểm tra sự hiện diện hoặc so khớp một phần giá trị thuộc tính.</p></header>
+    <section class="lesson-card"><h2>Ví dụ trên giao diện cửa hàng</h2>
+      <div class="demo">
+        <p><a href="https://example.com" target="_blank" rel="noopener noreferrer">Liên kết khuyến mãi mở tab mới</a></p>
+        <p><span class="product sale">Sản phẩm đang giảm giá</span></p>
+        <label for="email">Nhận thông báo giá: </label><input id="email" type="email" placeholder="ban@example.com">
+      </div>
+      <pre class="code-sample">a[target]          /* có thuộc tính target */
+a[href^="https"]   /* giá trị bắt đầu bằng https */
+[class~="sale"]    /* một từ trong danh sách class */
+input[type="email"]</pre>
+      <p>Các toán tử khác gồm <code>$=</code> (kết thúc bằng), <code>*=</code> (chứa chuỗi) và <code>|=</code> (giá trị bằng hoặc bắt đầu bằng từ kèm dấu gạch nối).</p>
+    </section>
+  </main>
+</body>
+</html>
