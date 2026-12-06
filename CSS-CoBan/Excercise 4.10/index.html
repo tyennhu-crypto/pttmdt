@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.10 | Background Style</title>
+  <link rel="stylesheet" href="../css/lab.css">
+  <style>
+    .promo-banner { min-height: 180px; padding: 24px; border-radius: 14px; color: #fff; background-color: #233b91; background-image: linear-gradient(90deg, rgba(20, 34, 86, .95), rgba(20, 34, 86, .15)), url("../css2/imgs/superhero-1.jpg"); background-position: center, right 32% center; background-size: cover, auto 260px; background-repeat: no-repeat; }
+    .sprite-demo { display: flex; flex-wrap: wrap; gap: 12px; }
+    .sprite-icon { display: inline-grid; min-width: 90px; min-height: 78px; place-items: center; border: 1px solid #cbd5e1; border-radius: 10px; background-image: url("../css/sprite.svg"); background-size: 180px 78px; color: white; font-weight: 800; }
+    .sprite-icon.second { background-position: -90px 0; }
+  </style>
+</head>
+<body>
+  <main class="lesson">
+    <nav class="lesson-nav" aria-label="Điều hướng bài học"><a href="../index.html">← Portfolio Lab CSS</a><a href="../Excercise 4.9/index.html">← Bài trước</a><a href="../Excercise 4.11/index.html">Bài tiếp theo →</a></nav>
+    <header class="lesson-header"><p class="lesson-number">Exercise 4.10 · Background Style</p><h1>Nền, ảnh nền và vị trí ảnh</h1><p>Kết hợp màu nền, ảnh nền, kích thước và vị trí để tạo banner rõ nội dung, không làm mất độ tương phản.</p></header>
+    <section class="lesson-card"><h2>Banner chương trình thành viên</h2>
+      <div class="demo"><div class="promo-banner"><h3>Ưu đãi thành viên</h3><p>Giảm giá cuối tuần · Áp dụng cho sản phẩm chọn lọc</p></div></div>
+      <pre class="code-sample">background-image: linear-gradient(...), url("../css2/imgs/superhero-1.jpg");
+background-position: center, right 32% center;
+background-size: cover, auto 260px;
+background-repeat: no-repeat;</pre>
+      <h3>Ý tưởng sprite với background-position</h3>
+      <div class="demo sprite-demo"><span class="sprite-icon">MUA</span><span class="sprite-icon second">YÊU THÍCH</span></div>
+      <p>Sprite gom nhiều biểu tượng vào một ảnh; đổi <code>background-position</code> để hiển thị vùng cần dùng. Hai ô trên dùng chung một tệp SVG sprite và đặt vị trí nền khác nhau.</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.13 | CSS Paragraphs</title>
+  <link rel="stylesheet" href="../css/lab.css">
+  <style>
+    .review { margin: 0; padding: 18px; border-left: 4px solid #3157d5; background: #eef2ff; line-height: 1.8; text-align: justify; text-indent: 1.5em; }
+    .review-label { margin-top: 18px; text-transform: uppercase; letter-spacing: .12em; text-shadow: 1px 1px 0 #cbd5e1; font-size: .82rem; font-weight: 850; }
+  </style>
+</head>
+<body>
+  <main class="lesson">
+    <nav class="lesson-nav" aria-label="Điều hướng bài học"><a href="../index.html">← Portfolio Lab CSS</a><a href="../Excercise 4.12/index.html">← Bài trước</a><a href="../Excercise 4.1/index.html">Về bài đầu →</a></nav>
+    <header class="lesson-header"><p class="lesson-number">Exercise 4.13 · CSS Paragraphs</p><h1>Trình bày đoạn văn dễ đọc</h1><p>Chiều rộng dòng, căn lề, thụt đầu dòng và giãn dòng cùng tạo nên nhịp đọc thoải mái.</p></header>
+    <section class="lesson-card"><h2>Đánh giá sản phẩm</h2>
+      <div class="demo"><p class="review">Chiếc bình giữ nhiệt có kích thước gọn, dễ mang theo khi đi học. Nắp đóng chắc chắn và lớp vỏ dễ vệ sinh. Mình thích phần mô tả sản phẩm rõ ràng vì có thể so sánh dung tích và chất liệu trước khi đặt hàng.</p><p class="review-label">Đánh giá đã xác thực · 12/2026</p></div>
+      <pre class="code-sample">.review {
+  text-align: justify;
+  text-indent: 1.5em;
+  line-height: 1.8;
+}
+.review-label {
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  text-shadow: 1px 1px 0 #cbd5e1;
+}</pre>
+      <p>Đoạn văn dùng căn lề, thụt đầu dòng và line-height; nhãn đánh giá minh họa text-transform, letter-spacing và text-shadow.</p>
+    </section>
+  </main>
+</body>
+</html>

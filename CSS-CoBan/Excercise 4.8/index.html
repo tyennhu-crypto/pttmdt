@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.8 | CSS Cascade</title>
+  <link rel="stylesheet" href="../css/lab.css">
+  <style>
+    p { color: #64748b; }
+    .cascade-demo p { color: #187751; }
+    #cascade-result { color: #3157d5; }
+  </style>
+</head>
+<body>
+  <main class="lesson">
+    <nav class="lesson-nav" aria-label="Điều hướng bài học"><a href="../index.html">← Portfolio Lab CSS</a><a href="../Excercise 4.7/index.html">← Bài trước</a><a href="../Excercise 4.9/index.html">Bài tiếp theo →</a></nav>
+    <header class="lesson-header"><p class="lesson-number">Exercise 4.8 · CSS Cascade</p><h1>Cascade và specificity</h1><p>Khi nhiều quy tắc cùng áp dụng, cascade quyết định khai báo nào thắng dựa trên độ ưu tiên và thứ tự.</p></header>
+    <section class="lesson-card"><h2>So sánh selector</h2>
+      <div class="demo cascade-demo"><p id="cascade-result">Màu xanh dương thắng selector class và selector phần tử do id có specificity cao hơn.</p></div>
+      <pre class="code-sample">p { color: #64748b; }                 /* 0-0-1 */
+.cascade-demo p { color: #187751; }  /* 0-1-1 */
+#cascade-result { color: #3157d5; }  /* 1-0-0 */</pre>
+      <p>Specificity thường được so theo id, class/attribute/pseudo-class rồi đến element. Nếu độ ưu tiên bằng nhau, quy tắc xuất hiện sau thắng; hạn chế dùng <code>!important</code> tùy tiện.</p>
+    </section>
+  </main>
+</body>
+</html>

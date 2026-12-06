@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4.3 | External Style Sheets</title>
+  <link rel="stylesheet" href="../css/lab.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="lesson">
+    <nav class="lesson-nav" aria-label="Điều hướng bài học"><a href="../index.html">← Portfolio Lab CSS</a><a href="../Excercise 4.2/index.html">← Bài trước</a><a href="../Excercise 4.4/index.html">Bài tiếp theo →</a></nav>
+    <header class="lesson-header">
+      <p class="lesson-number">Exercise 4.3 · External Style Sheets</p>
+      <h1>Tách CSS thành tệp riêng</h1>
+      <p>Liên kết một stylesheet bên ngoài để HTML tập trung vào nội dung, còn quy tắc trình bày có thể tái sử dụng.</p>
+    </header>
+    <section class="lesson-card">
+      <h2>Một kiểu trình bày dùng lại được</h2>
+      <div class="demo"><article class="external-product"><span class="external-label">CSS ngoài</span><h3>Tai nghe không dây</h3><p>Thiết kế quy tắc trong <code>styles.css</code>, sau đó liên kết bằng thẻ <code>&lt;link&gt;</code>.</p></article></div>
+      <pre class="code-sample">&lt;link rel="stylesheet" href="styles.css"&gt;</pre>
+      <p>Đổi kiểu trong tệp CSS này sẽ cập nhật thành phần mẫu mà không cần sửa nội dung HTML.</p>
+    </section>
+  </main>
+</body>
+</html>
