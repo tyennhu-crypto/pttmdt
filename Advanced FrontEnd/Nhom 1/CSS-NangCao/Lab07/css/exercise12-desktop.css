@@ -1,0 +1,5 @@
+.exercise12-nav { display: flex; justify-content: space-between; gap: 12px; padding: 14px 18px; background: #20342c; }
+.exercise12-nav a { color: #fffefa; font-size: 12px; text-decoration: none; }
+.exercise12-columns { display: grid; grid-template-columns: 1.65fr 1fr; gap: 14px; margin-top: 14px; }
+.exercise12-columns .demo-box { min-height: 145px; padding: 16px; }
+.exercise12-note { margin-top: 16px; color: #647069; font-size: 12px; line-height: 1.8; }

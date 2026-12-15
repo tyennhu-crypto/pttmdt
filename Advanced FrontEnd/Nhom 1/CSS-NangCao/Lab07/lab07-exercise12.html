@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>7.12–7.13 Media Queries & Viewport — Lab 07</title>
+  <link rel="stylesheet" href="css/layout-exercises.css">
+  <link rel="stylesheet" href="css/exercise12-desktop.css">
+  <link rel="stylesheet" href="css/exercise12-mobile.css">
+</head>
+<body class="lab-exercise">
+  <header class="lesson-header"><div class="container lesson-header-inner"><a class="lesson-brand" href="../index.html">N<span>.</span></a><a href="index.html">← Danh mục Lab 07</a></div></header>
+  <main class="container lesson-shell">
+    <p class="lesson-kicker">LAB 07 · EXERCISE 7.12 & 7.13</p>
+    <h1>Media Queries & Viewport</h1>
+    <p class="lesson-lead">Bài 7.12 và 7.13 được thực hiện trên cùng một trang. Desktop/mobile có stylesheet riêng; mục Viewport bên dưới là phần tiếp nối của Exercise 7.12, không tạo HTML riêng.</p>
+    <section class="lesson-demo" id="media-queries">
+      <p class="demo-caption">7.12 · DESKTOP STYLESHEET + MOBILE STYLESHEET</p>
+      <nav class="exercise12-nav" aria-label="Điều hướng responsive"><a href="#media-queries">Overview</a><a href="#desktop">Desktop layout</a><a href="#mobile">Mobile layout</a><a href="#viewport">Viewport</a></nav>
+      <div class="exercise12-columns"><div class="demo-box" id="desktop"><strong class="media-desktop-only">Desktop: hai cột nội dung</strong><strong class="media-mobile-only">Mobile: một cột dễ đọc</strong><p class="exercise12-note">Resize trình duyệt để quan sát điều hướng chuyển từ một hàng sang hai cột và nội dung đổi thành một cột.</p></div><aside class="demo-box warm" id="mobile">Sidebar chuyển xuống dưới khi khung hẹp.</aside></div>
+    </section>
+    <section class="viewport-callout" id="viewport" aria-labelledby="viewport-title"><strong id="viewport-title">7.13 · Setting the Viewport</strong><p>Thẻ <code>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</code> đã được đặt trong <code>&lt;head&gt;</code> của trang này. Nó giúp trình duyệt mobile dùng chiều rộng thiết bị làm viewport CSS, nhờ đó media query và điều hướng responsive hoạt động đúng.</p><p><strong>Ghi chú:</strong> 7.13 dùng chung file HTML, desktop stylesheet và mobile stylesheet với 7.12; liên kết mục 7.13 trên portfolio trỏ tới neo này.</p></section>
+    <aside class="lesson-note"><strong>Kiểm tra:</strong> Dùng DevTools responsive mode, thử chiều rộng dưới và trên 700px; xác nhận menu, số cột và nội dung đều hiển thị hợp lý.</aside>
+    <nav class="lesson-nav"><a href="lab07-exercise11.html">← Bài 7.11</a><a href="lab07-exercise14.html">Bài 7.14 →</a></nav>
+  </main>
+</body>
+</html>

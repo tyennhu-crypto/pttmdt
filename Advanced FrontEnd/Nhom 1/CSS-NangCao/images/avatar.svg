@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Minh họa avatar chữ N</title>
+  <desc id="desc">Chân dung minh họa tối giản với nền xanh sage và chữ N.</desc>
+  <rect width="320" height="320" rx="160" fill="#dce8d9"/>
+  <circle cx="160" cy="127" r="67" fill="#e9a47e"/>
+  <path d="M56 306c8-74 47-112 104-112s96 38 104 112" fill="#20342c"/>
+  <path d="M107 126c0-41 22-69 56-69 31 0 51 24 54 62-17-10-31-26-37-41-17 26-40 42-73 48z" fill="#17231f"/>
+  <text x="160" y="286" text-anchor="middle" fill="#fffefa" font-family="Arial,sans-serif" font-size="29" font-weight="700">N</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-labelledby="title desc">
+  <title id="title">Minh họa layout editorial</title>
+  <desc id="desc">Các dải hình học trừu tượng màu sage, đất nung và xanh đậm.</desc>
+  <rect width="900" height="440" fill="#dce8d9"/>
+  <circle cx="710" cy="112" r="118" fill="#e9a47e"/>
+  <path d="M0 315 230 130l190 160 160-115 320 210v55H0z" fill="#91aa91"/>
+  <path d="M0 370 250 235l200 115 205-103 245 126v67H0z" fill="#20342c"/>
+  <rect x="74" y="58" width="310" height="225" rx="5" fill="#fffefa"/>
+  <rect x="100" y="87" width="120" height="12" rx="6" fill="#e9a47e"/>
+  <rect x="100" y="122" width="250" height="10" rx="5" fill="#dce8d9"/>
+  <rect x="100" y="146" width="210" height="10" rx="5" fill="#dce8d9"/>
+  <rect x="100" y="183" width="95" height="67" rx="4" fill="#e9a47e"/>
+  <rect x="207" y="183" width="143" height="67" rx="4" fill="#dce8d9"/>
+</svg>

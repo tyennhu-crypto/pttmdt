@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>7.19 Using Bootstrap — Lab 07</title>
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/layout-exercises.css">
+</head>
+<body class="lab-exercise">
+  <header class="lesson-header"><div class="container lesson-header-inner"><a class="lesson-brand" href="../index.html">N<span>.</span></a><a href="index.html">← Danh mục Lab 07</a></div></header>
+  <main class="container lesson-shell">
+    <p class="lesson-kicker">LAB 07 · EXERCISE 7.19</p>
+    <h1>Using Bootstrap</h1>
+    <p class="lesson-lead">Thực hành Bootstrap grid, navbar, list group, button, panel, jumbotron và nested columns. Bootstrap 5 dùng card/hero thay cho component panel/jumbotron đã ngừng tích hợp sẵn.</p>
+    <section class="bootstrap-showcase">
+      <p class="demo-caption">BOOTSTRAP 5.3 · LOCAL CSS/JS · RESPONSIVE GRID</p>
+      <nav class="navbar navbar-expand navbar-dark rounded px-3" aria-label="Bootstrap demo navigation"><a class="navbar-brand" href="#bootstrap-grid">Studio</a><div class="navbar-nav ms-auto"><a class="nav-link" href="#bootstrap-grid">Grid</a><a class="nav-link" href="#bootstrap-components">Components</a></div></nav>
+      <section class="bootstrap-jumbotron" id="bootstrap-grid"><p class="lab-kicker">JUMBOTRON-STYLE HERO</p><h2 class="h4">Bố cục linh hoạt với Bootstrap Grid</h2><p class="text-secondary mb-3">Container, row, columns và nested columns tạo nên layout thích ứng.</p><a class="btn btn-success btn-sm" href="#bootstrap-components">Khám phá components</a></section>
+      <div class="row g-3">
+        <div class="col-12 col-md-8"><div class="bootstrap-panel h-100"><h3>Panel-style card · cột cha 8</h3><p class="text-secondary small mb-3">Trong cột này là nested row với hai cột con.</p><div class="row g-2"><div class="col-6"><div class="p-3 bg-light rounded small">Nested column 6</div></div><div class="col-6"><div class="p-3 bg-light rounded small">Nested column 6</div></div></div></div></div>
+        <aside class="col-12 col-md-4" id="bootstrap-components"><div class="list-group"><a class="list-group-item list-group-item-action active" href="#bootstrap-grid">Grid system</a><a class="list-group-item list-group-item-action" href="#bootstrap-components">Navbar</a><a class="list-group-item list-group-item-action" href="#bootstrap-components">Button & components</a></div></aside>
+      </div>
+      <p class="small text-secondary mt-3 mb-0">Bootstrap CSS/JS được tham chiếu tương đối từ thư mục Lab07 để hỗ trợ local và GitHub Pages subpath.</p>
+    </section>
+    <aside class="lesson-note"><strong>Ghi nhớ:</strong> Bootstrap 5 không còn component jumbotron/panel riêng; ví dụ dựng hero và panel-style bằng utilities, card-like markup cùng Bootstrap grid.</aside>
+    <nav class="lesson-nav"><a href="lab07-exercise18.html">← Bài 7.18</a><a href="index.html">Danh mục Lab 07 →</a></nav>
+  </main>
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

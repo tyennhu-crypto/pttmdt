@@ -1,0 +1,25 @@
+:root { --lab-ink: #342820; --lab-muted: #78695e; --lab-paper: #eee3d3; --lab-line: #d7c7b3; --lab-accent: #a66f4f; }
+body.lab-page { min-height: 100vh; color: var(--lab-ink); background: var(--lab-paper); font-family: "Segoe UI", Arial, sans-serif; }
+.lab-topbar { border-bottom: 1px solid var(--lab-line); }
+.lab-brand { color: var(--lab-ink); font: 800 24px "Segoe UI", Arial, sans-serif; letter-spacing: -1.5px; text-decoration: none; }
+.lab-brand span { color: var(--lab-accent); }
+.back-link, .lab-footer a { color: var(--lab-muted); font-size: 13px; text-decoration: none; }
+.back-link:hover, .lab-footer a:hover { color: var(--lab-accent); }
+.lab-intro { max-width: 740px; padding: 52px 0 65px; }
+.lab-kicker { color: #7e8981; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; }
+.lab-intro h1 { margin: 0 0 17px; font: 700 clamp(42px, 7vw, 68px)/1.08 "Segoe UI", Arial, sans-serif; letter-spacing: -3px; }
+.lab-intro h1 span { color: #9c8065; font: italic 400 1em "Segoe UI", Arial, sans-serif; }
+.lab-lead { max-width: 620px; margin-bottom: 25px; color: var(--lab-muted); font-size: 16px; line-height: 1.8; }
+.exercise-card { display: flex; min-height: 112px; align-items: center; gap: 16px; padding: 18px; border: 1px solid var(--lab-line); color: var(--lab-ink); background: #faf5ec; text-decoration: none; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.exercise-card:hover { transform: translateY(-3px); border-color: #b79b7d; box-shadow: 0 12px 28px #3428200c; color: var(--lab-ink); }
+.exercise-card > span { display: grid; width: 40px; height: 40px; flex: 0 0 auto; place-items: center; border-radius: 50%; color: #806347; background: #e9ddcc; font: 700 11px "Segoe UI", Arial, sans-serif; }
+.exercise-card div { flex: 1; }
+.exercise-card h3 { margin: 0 0 5px; font: 700 15px "Segoe UI", Arial, sans-serif; }
+.exercise-card p { margin: 0; color: var(--lab-muted); font-size: 11px; }
+.exercise-card b { color: var(--lab-accent); font-size: 17px; font-weight: 500; }
+.lab-footer { margin-top: 70px; border-top: 1px solid var(--lab-line); color: var(--lab-muted); font-size: 11px; }
+@media (max-width: 575px) { .lab-intro { padding: 36px 0 48px; } .lab-intro h1 { letter-spacing: -2px; } .lab-lead { font-size: 14px; } }
+.exercise-catalog { display: grid; gap: 42px; }
+.catalog-group > h2 { margin: 0 0 18px; font: 700 20px "Segoe UI", Arial, sans-serif; letter-spacing: -.6px; }
+.catalog-group > .lab-kicker { margin-bottom: 7px; }
+.catalog-last { padding-bottom: 25px; }

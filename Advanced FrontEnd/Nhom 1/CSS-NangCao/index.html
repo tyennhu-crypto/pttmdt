@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eee3d3">
+  <meta name="description" content="Portfolio của Trần Thị Yến Như và bài thực hành Advanced CSS – Layout, Lab 07 tại UEH.">
+  <title>Trần Thị Yến Như — Advanced CSS Layout</title>
+  <link rel="icon" type="image/png" href="images/avatar-clover.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Điều hướng chính">
+      <a class="wordmark" href="#home" aria-label="Về đầu trang"><img src="images/avatar-clover.png" alt=""></a>
+      <div class="nav-links">
+        <a href="#profile">Hồ sơ</a>
+        <a href="#lab">Lab 07</a>
+        <a href="#learning">Kiến thức</a>
+        <a href="#reflection">Tự đánh giá</a>
+      </div>
+      <a class="nav-contact" href="#profile">Thông tin cá nhân <span aria-hidden="true">↘</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> UEH · PHÁT TRIỂN ỨNG DỤNG TMĐT</p>
+        <h1 id="hero-title">Trần Thị Yến Như<br><span>Tỉ mỉ trong từng bố cục.</span></h1>
+        <p class="hero-description">Mình tìm hiểu cách những dòng CSS biến nội dung khô khan thành trải nghiệm dễ chịu — rõ ràng, hài hòa và vừa vặn trên mọi màn hình.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#lab">Xem Lab 07 <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#profile">Hồ sơ của mình <span aria-hidden="true">→</span></a>
+        </div>
+        <p class="hero-note">MSSV 33252020056 <span>·</span> CSS nâng cao <span>·</span> Lab 07</p>
+      </div>
+      <div class="hero-art" aria-label="Minh họa hành trình học thiết kế giao diện">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-sun"></div>
+        <img class="avatar-illustration" src="images/avatar-yen-nhu.jpg" alt="Ảnh đại diện mèo trắng cầm cỏ bốn lá">
+        <div class="art-card">
+          <strong>LAB 07 · PRACTICE</strong>
+        </div>
+        <span class="art-caption">YẾN NHƯ · UEH</span>
+      </div>
+      <a class="scroll-cue" href="#profile"><span></span> CUỘN ĐỂ KHÁM PHÁ</a>
+    </section>
+
+    <section class="section-wrap profile-section" id="profile" aria-labelledby="profile-title">
+      <div class="section-heading">
+        <p class="eyebrow">4.1 / THÔNG TIN CÁ NHÂN</p>
+        <h2 id="profile-title">Góc nhỏ phía sau<br><span>những dòng CSS.</span></h2>
+      </div>
+      <div class="profile-details">
+        <p class="lead">Mình là <strong>Trần Thị Yến Như</strong>, sinh viên UEH với MSSV <strong>33252020056</strong>.</p>
+        <dl class="profile-facts">
+          <div><dt>Họ và tên</dt><dd>Trần Thị Yến Như</dd></div>
+          <div><dt>Giới tính</dt><dd>Nữ</dd></div>
+          <div><dt>MSSV</dt><dd>33252020056</dd></div>
+          <div><dt>Lớp học phần</dt><dd>26C3INF50902701</dd></div>
+          <div><dt>Ảnh đại diện</dt><dd class="avatar-fact"><img src="images/avatar-yen-nhu.jpg" alt="Mèo trắng cầm cỏ bốn lá"><a href="images/avatar-yen-nhu.jpg">Mèo trắng và cỏ bốn lá · xem ảnh</a></dd></div>
+        </dl>
+        <a class="text-link" href="#contact">Thông tin liên hệ <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="about-stat"><strong>07</strong><span>Lab thực hành<br>Advanced CSS</span></div>
+    </section>
+
+    <section class="lab-intro-section" id="lab" aria-labelledby="lab-title">
+      <div class="section-wrap lab-intro-grid">
+        <div class="section-heading">
+          <p class="eyebrow">4.2 / GIỚI THIỆU BÀI THỰC HÀNH</p>
+          <h2 id="lab-title">Advanced CSS<br><span>Nghệ thuật sắp đặt.</span></h2>
+        </div>
+        <div class="lab-intro-copy">
+          <p class="lead">Lab 07 là hành trình học cách sắp xếp từng khoảng trống trên trang web bằng CSS nâng cao.</p>
+          <p>Từ <em>document flow, positioning, float &amp; clear</em> đến <em>media queries, transforms, transitions, animations</em> và <em>Bootstrap</em>, mỗi bài tập giúp mình hiểu sâu hơn mối liên kết giữa bố cục và cảm xúc người xem. Đây là nền tảng để tạo nên những giao diện thích ứng trọn vẹn: mạch lạc trên máy tính, gọn gàng trên điện thoại, cùng những chuyển động vừa đủ tinh tế.</p>
+          <a class="button button-dark" href="Lab07/index.html">Khám phá Lab 07 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap exercises-section" aria-labelledby="exercise-title">
+      <div class="work-heading">
+        <div class="section-heading compact-heading">
+          <p class="eyebrow">4.3 / DANH SÁCH EXERCISE</p>
+          <h2 id="exercise-title">19 bài tập,<br><span>một nền tảng vững.</span></h2>
+        </div>
+        <p>Chọn từng bài để xem ví dụ thực hành. Mục 7.13 dùng chung trang với 7.12 và mở trực tiếp phần Viewport.</p>
+      </div>
+
+      <div class="exercise-groups">
+        <section class="exercise-group" aria-labelledby="group-flow">
+          <div class="group-heading"><span>01 — 04</span><h3 id="group-flow">Document flow, positioning & z-index</h3></div>
+          <div class="exercise-links">
+            <a href="Lab07/lab07-exercise01.html"><span>7.1</span> Document Flow <b>↗</b></a>
+            <a href="Lab07/lab07-exercise02.html"><span>7.2</span> Relative Positioning <b>↗</b></a>
+            <a href="Lab07/lab07-exercise03.html"><span>7.3</span> Absolute Positioning <b>↗</b></a>
+            <a href="Lab07/lab07-exercise04.html"><span>7.4</span> Stacking Using Z-Index <b>↗</b></a>
+          </div>
+        </section>
+        <section class="exercise-group" aria-labelledby="group-floats">
+          <div class="group-heading"><span>05 — 09</span><h3 id="group-floats">Float, clear & positioning</h3></div>
+          <div class="exercise-links">
+            <a href="Lab07/lab07-exercise05.html"><span>7.5</span> Floating Elements <b>↗</b></a>
+            <a href="Lab07/lab07-exercise06.html"><span>7.6</span> Floating in a Container <b>↗</b></a>
+            <a href="Lab07/lab07-exercise07.html"><span>7.7</span> Floating Multiple Items <b>↗</b></a>
+            <a href="Lab07/lab07-exercise08.html"><span>7.8</span> Floating and Clearing <b>↗</b></a>
+            <a href="Lab07/lab07-exercise09.html"><span>7.9</span> Using Positioning <b>↗</b></a>
+          </div>
+        </section>
+        <section class="exercise-group" aria-labelledby="group-responsive">
+          <div class="group-heading"><span>10 — 13</span><h3 id="group-responsive">Multi-column, responsive & viewport</h3></div>
+          <div class="exercise-links">
+            <a href="Lab07/lab07-exercise10.html"><span>7.10</span> Two-Column Layout <b>↗</b></a>
+            <a href="Lab07/lab07-exercise11.html"><span>7.11</span> Three-Column Layout <b>↗</b></a>
+            <a href="Lab07/lab07-exercise12.html#media-queries"><span>7.12</span> Media Queries <b>↗</b></a>
+            <a href="Lab07/lab07-exercise12.html#viewport"><span>7.13</span> Setting the Viewport <small>cùng trang 7.12</small><b>↗</b></a>
+          </div>
+        </section>
+        <section class="exercise-group" aria-labelledby="group-effects">
+          <div class="group-heading"><span>14 — 18</span><h3 id="group-effects">Transforms, transitions & effects</h3></div>
+          <div class="exercise-links">
+            <a href="Lab07/lab07-exercise14.html"><span>7.14</span> Transforms <b>↗</b></a>
+            <a href="Lab07/lab07-exercise15.html"><span>7.15</span> Transitions <b>↗</b></a>
+            <a href="Lab07/lab07-exercise16.html"><span>7.16</span> More Transitions <b>↗</b></a>
+            <a href="Lab07/lab07-exercise17.html"><span>7.17</span> Filters <b>↗</b></a>
+            <a href="Lab07/lab07-exercise18.html"><span>7.18</span> Animations <b>↗</b></a>
+          </div>
+        </section>
+        <section class="exercise-group exercise-group-last" aria-labelledby="group-bootstrap">
+          <div class="group-heading"><span>19</span><h3 id="group-bootstrap">Bootstrap grid system</h3></div>
+          <div class="exercise-links">
+            <a href="Lab07/lab07-exercise19.html"><span>7.19</span> Using Bootstrap <b>↗</b></a>
+          </div>
+        </section>
+      </div>
+      <p class="exercise-index-link"><a class="text-link" href="Lab07/index.html">Xem danh mục và ví dụ layout bổ sung <span aria-hidden="true">→</span></a></p>
+    </section>
+
+    <section class="skills-section" id="learning" aria-labelledby="learning-title">
+      <div class="section-wrap">
+        <div class="section-heading compact-heading">
+          <p class="eyebrow">4.4 / KIẾN THỨC & KỸ NĂNG</p>
+          <h2 id="learning-title">Mình đã học cách<br><span>xây dựng giao diện.</span></h2>
+        </div>
+        <div class="learning-grid">
+          <article class="learning-card"><span>01 / DOCUMENT FLOW</span><h3>Flow & display</h3><p>Mình hiểu thứ tự hiển thị tự nhiên của phần tử và dùng thuộc tính <em>display</em> để thay đổi cách chúng xuất hiện trong trang.</p></article>
+          <article class="learning-card"><span>02 / POSITIONING</span><h3>Định vị phần tử</h3><p>Mình thực hành <em>relative</em> và <em>absolute positioning</em> để sắp xếp nội dung chính xác mà vẫn giữ bố cục dễ theo dõi.</p></article>
+          <article class="learning-card"><span>03 / LAYERING</span><h3>Kiểm soát z-index</h3><p>Mình dùng <em>z-index</em> để xác định thứ tự chồng lớp, giúp các thành phần nổi bật đúng vị trí và không che nội dung quan trọng.</p></article>
+          <article class="learning-card"><span>04 / FLOAT & CLEAR</span><h3>Sắp xếp nội dung</h3><p>Mình áp dụng <em>float</em> và <em>clear</em> để bố trí phần tử, đồng thời kiểm soát cách văn bản bao quanh hình ảnh.</p></article>
+          <article class="learning-card"><span>05 / MULTI-COLUMN</span><h3>Bố cục nhiều cột</h3><p>Mình xây dựng bố cục nhiều cột bằng <em>float</em> và <em>positioning</em>, chú ý khoảng cách để nội dung luôn rõ ràng.</p></article>
+          <article class="learning-card"><span>06 / RESPONSIVE</span><h3>Thiết kế thích ứng</h3><p>Mình kết hợp <em>media queries</em> và <em>viewport</em> để giao diện hiển thị phù hợp trên điện thoại, máy tính bảng và máy tính.</p></article>
+          <article class="learning-card"><span>07 / CSS EFFECTS</span><h3>Hiệu ứng tinh tế</h3><p>Mình sử dụng <em>transforms</em>, <em>transitions</em>, <em>filters</em> và <em>animations</em> vừa đủ để tăng phản hồi trực quan.</p></article>
+          <article class="learning-card"><span>08 / BOOTSTRAP</span><h3>Tận dụng Bootstrap</h3><p>Mình thực hành <em>Bootstrap grid system</em> và các thành phần có sẵn để xây dựng giao diện nhất quán, tiết kiệm thời gian.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap reflection-section" id="reflection" aria-labelledby="reflection-title">
+      <div class="reflection-heading">
+        <p class="eyebrow">4.5 / TỰ ĐÁNH GIÁ</p>
+        <h2 id="reflection-title">Điều đọng lại<br><span>là hiểu vì sao.</span></h2>
+      </div>
+      <div class="reflection-copy">
+        <p>Qua Lab 07, mình tâm đắc nhất sự kết hợp giữa <em>document flow</em>, <em>positioning</em> và <em>media queries</em>, vì bố cục vững vàng quan trọng hơn hiệu ứng cầu kỳ. Hai bài 7.11 và 7.12 để lại nhiều ấn tượng: dàn trang ba cột đòi hỏi cẩn trọng khi nội dung dài, còn <em>breakpoint</em> giúp mình thiết kế riêng cho di động thay vì chỉ thu nhỏ màn hình máy tính. Mình sẽ ưu tiên giao diện thích ứng với <em>viewport</em> chuẩn, đơn vị linh hoạt và kiểm tra kỹ trên nhiều thiết bị. Trong Thương mại điện tử, kỹ thuật này giúp trang danh mục rõ ràng, chi tiết sản phẩm mạch lạc, menu gọn trên điện thoại và hiệu ứng <em>hover</em> tinh tế để giữ chân khách hàng.</p>
+        <div class="reflection-meta"><span>GHI CHÚ SAU THỰC HÀNH</span><span>127 từ</span></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="section-wrap contact-inner">
+        <div><p class="eyebrow">KẾT NỐI</p><h2 id="contact-title">Cùng học hỏi,<br><span>cùng xây dựng.</span></h2></div>
+        <div class="contact-links">
+          <a class="contact-link" href="#profile">Thông tin cá nhân <span aria-hidden="true">↗</span></a>
+          <a class="contact-link" href="https://github.com/tyennhu-crypto/pttmdt" target="_blank" rel="noopener noreferrer">GitHub cá nhân <span aria-hidden="true">↗</span></a>
+          <a class="contact-link" href="#home">Trở về đầu trang <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-inner"><a class="wordmark" href="#home" aria-label="Về đầu trang"><img src="images/avatar-clover.png" alt=""></a><p>Trần Thị Yến Như · MSSV 33252020056 <span>© 2026</span></p><a href="Lab07/index.html">Advanced CSS — Lab 07 ↗</a></div>
+  </footer>
+</body>
+</html>
